@@ -1,0 +1,22 @@
+@use "./base.scss";
+:root { --light: #FAF7FA; --lightgray: #E5C9DC; --gray: #A0006D; --darkgray: #242124; --dark: #242124; --secondary: #B50078; --tertiary: #A0006D; --highlight: #F5E6F0; --textHighlight: #F5E6F0; --accent: #D6008D; }
+:root[saved-theme="dark"] { --light: #121014; --lightgray: #493044; --gray: #FF70C5; --darkgray: #F2EDF2; --dark: #F2EDF2; --secondary: #FF70C5; --tertiary: #C026D3; --highlight: #211923; --textHighlight: #493044; --accent: #FF2DAA; }
+html, body { max-width: 100%; margin: 0; }
+.page { max-width: 860px; width: 100%; box-sizing: border-box; padding: 0 clamp(16px, 4vw, 40px); margin: 0 auto; }
+.page > #quartz-body { display: block !important; width: 100%; padding: 0; }
+.page > #quartz-body > .sidebar { display: none !important; }
+.page > #quartz-body > .center { width: 100%; min-width: 0; margin: 0; padding: 0; }
+header { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; border-bottom: 2px solid var(--accent); padding: 12px 0; }
+header .page-title { flex: 1 1 220px; margin: 0; }
+header .search { min-width: 0; max-width: 100%; flex: 0 1 200px; }
+article, .popover-hint { min-width: 0; overflow-wrap: anywhere; }
+article h1, article h2, article h3 { color: var(--secondary); }
+article img, article svg, .mermaid svg { max-width: 100%; height: auto; }
+.mermaid { max-width: 100%; overflow: visible; }
+.table-container { overflow: visible !important; max-width: 100%; }
+article table { width: 100%; table-layout: fixed; border-collapse: collapse; }
+article th, article td { white-space: normal; overflow-wrap: anywhere; padding: .5rem; border: 1px solid var(--lightgray); }
+article th { background: var(--highlight); color: var(--secondary); }
+article pre { white-space: pre-wrap; overflow-wrap: anywhere; max-width: 100%; }
+article pre code { white-space: pre-wrap; }
+@media (max-width: 600px) { article th, article td { padding: .3rem; font-size: .85rem; } }
