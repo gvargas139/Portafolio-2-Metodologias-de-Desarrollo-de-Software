@@ -1,8 +1,7 @@
 ---
-title: "Portafolio N.º 2"
+title: "Metodologías de Desarrollo de Software"
 ---
 
-# Metodologías de Desarrollo de Software
 
 **Estudiante:** Germán Maurer · **Docente:** Iván Ayala Ayala  
 **Técnico en Informática — Primer año** · **Entrega:** 08/12/2026
